@@ -1,0 +1,60 @@
+
+#include <physical_layouts.dtsi>
+/ {
+    physical_layout0: physical_layout0 {
+        compatible = "zmk,physical-layout";
+        display-name = "Layout";
+        keys
+            = <&key_physical_attrs 100 100 50 63 0 0 0>
+			,<&key_physical_attrs 100 100 150 63 0 0 0>
+			,<&key_physical_attrs 100 100 250 38 0 0 0>
+			,<&key_physical_attrs 100 100 350 25 0 0 0>
+			,<&key_physical_attrs 100 100 450 38 0 0 0>
+			,<&key_physical_attrs 100 100 550 38 0 0 0>
+			,<&key_physical_attrs 100 100 650 88 0 0 0>
+			,<&key_physical_attrs 100 100 950 75 0 0 0>
+			,<&key_physical_attrs 100 100 1050 38 0 0 0>
+			,<&key_physical_attrs 100 100 1150 38 0 0 0>
+			,<&key_physical_attrs 100 100 1250 25 0 0 0>
+			,<&key_physical_attrs 100 100 1350 38 0 0 0>
+			,<&key_physical_attrs 100 100 1450 63 0 0 0>
+			,<&key_physical_attrs 100 100 1550 63 0 0 0>
+			,<&key_physical_attrs 100 100 50 163 0 0 0>
+			,<&key_physical_attrs 100 100 150 163 0 0 0>
+			,<&key_physical_attrs 100 100 250 138 0 0 0>
+			,<&key_physical_attrs 100 100 350 125 0 0 0>
+			,<&key_physical_attrs 100 100 450 138 0 0 0>
+			,<&key_physical_attrs 100 100 550 138 0 0 0>
+			,<&key_physical_attrs 100 100 650 188 0 0 0>
+			,<&key_physical_attrs 100 100 950 175 0 0 0>
+			,<&key_physical_attrs 100 100 1050 138 0 0 0>
+			,<&key_physical_attrs 100 100 1150 138 0 0 0>
+			,<&key_physical_attrs 100 100 1250 125 0 0 0>
+			,<&key_physical_attrs 100 100 1350 138 0 0 0>
+			,<&key_physical_attrs 100 100 1450 163 0 0 0>
+			,<&key_physical_attrs 100 100 1550 163 0 0 0>
+			,<&key_physical_attrs 100 100 50 263 0 0 0>
+			,<&key_physical_attrs 100 100 150 263 0 0 0>
+			,<&key_physical_attrs 100 100 250 238 0 0 0>
+			,<&key_physical_attrs 100 100 350 225 0 0 0>
+			,<&key_physical_attrs 100 100 450 238 0 0 0>
+			,<&key_physical_attrs 100 100 550 238 0 0 0>
+			,<&key_physical_attrs 100 100 950 275 0 0 0>
+			,<&key_physical_attrs 100 100 1050 238 0 0 0>
+			,<&key_physical_attrs 100 100 1150 238 0 0 0>
+			,<&key_physical_attrs 100 100 1250 225 0 0 0>
+			,<&key_physical_attrs 100 100 1350 238 0 0 0>
+			,<&key_physical_attrs 100 100 1450 263 0 0 0>
+			,<&key_physical_attrs 100 100 1550 263 0 0 0>
+			,<&key_physical_attrs 100 100 267 372 (-1000) 267 372>
+			,<&key_physical_attrs 100 100 388 350 0 0 0>
+			,<&key_physical_attrs 100 100 509 355 1000 509 355>
+			,<&key_physical_attrs 150 100 602 466 (-7000) 602 466>
+			,<&key_physical_attrs 100 100 1056 382 6000 1056 382>
+			,<&key_physical_attrs 100 100 1092 372 (-1000) 1092 372>
+			,<&key_physical_attrs 100 100 1213 350 0 0 0>
+			,<&key_physical_attrs 100 100 1334 355 1000 1334 355>
+            ;
+    };
+};
+    
